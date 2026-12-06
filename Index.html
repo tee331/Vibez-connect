@@ -1,1 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibez Connect</title>
 
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101020;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #6a0dad;
+    padding: 25px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.container {
+    padding: 25px;
+}
+
+input {
+    display: block;
+    width: 85%;
+    padding: 13px;
+    margin: 12px auto;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    background: #b026ff;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.category {
+    background: #242440;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#home {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>VIBEZ CONNECT</h1>
+<p>Connect • Chat • Share • Belong</p>
+</header>
+
+<div class="container" id="login">
+
+<h2>Welcome to Vibez Connect</h2>
+<p>Create your account or log in.</p>
+
+<input type="text" id="username" placeholder="Enter username">
+<input type="password" id="password" placeholder="Enter password">
+
+<button onclick="login()">Enter Vibez Connect</button>
+
+</div>
+
+<div class="container" id="home">
+
+<h2 id="welcome"></h2>
+
+<p>Choose your community category.</p>
+
+<div class="categories">
+
+<div class="category">👑 PRIVILEGE</div>
+<div class="category">🐎 LEGITIMATE</div>
+<div class="category">🥉 RISING STAR</div>
+<div class="category">🔥 IBILE</div>
+<div class="category">👤 CIVILIAN</div>
+<div class="category">🇳🇬 RESTRICTED</div>
+<div class="category">🗑️ BIN</div>
+
+</div>
+
+<h2>Media Section</h2>
+<p>Share your videos, posts and streaks.</p>
+
+</div>
+
+<script>
+function login() {
+    let username = document.getElementById("username").value;
+
+    if (username.trim() === "") {
+        alert("Please enter your username");
+        return;
+    }
+
+    document.getElementById("login").style.display = "none";
+    document.getElementById("home").style.display = "block";
+
+    document.getElementById("welcome").innerText =
+        "Welcome, " + username + "!";
+}
+</script>
+
+</body>
+  </html>
